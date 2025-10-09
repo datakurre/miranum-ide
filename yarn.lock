@@ -6941,6 +6941,35 @@ __metadata:
   languageName: node
   linkType: hard
 
+"bpmn-js@npm:^8.0.0":
+  version: 8.10.0
+  resolution: "bpmn-js@npm:8.10.0"
+  dependencies:
+    bpmn-moddle: "npm:^7.1.2"
+    css.escape: "npm:^1.5.1"
+    diagram-js: "npm:^7.8.2"
+    diagram-js-direct-editing: "npm:^1.6.3"
+    ids: "npm:^1.0.0"
+    inherits: "npm:^2.0.4"
+    min-dash: "npm:^3.5.2"
+    min-dom: "npm:^3.1.3"
+    object-refs: "npm:^0.3.0"
+    tiny-svg: "npm:^2.2.2"
+  checksum: 10c0/c5140a7bdfb494bc36b67d297c97bff87f88fc178b54cf4040273521bc96b18f0826c23094e8e0b1d73b09a00a3546a27479b8f2e023c8cc526c721c14afcd93
+  languageName: node
+  linkType: hard
+
+"bpmn-moddle@npm:^7.1.2":
+  version: 7.1.3
+  resolution: "bpmn-moddle@npm:7.1.3"
+  dependencies:
+    min-dash: "npm:^3.5.2"
+    moddle: "npm:^5.0.2"
+    moddle-xml: "npm:^9.0.6"
+  checksum: 10c0/c4233ff6eececa0aebfdc911d9f02ec9545661469b6d9e6382e614f28566370d4557faa26bd596de1f7127ebb1c4403dd8b9281fb7f23e35da8c0a48f328dc80
+  languageName: node
+  linkType: hard
+
 "bpmn-moddle@npm:^9.0.1, bpmn-moddle@npm:^9.0.4":
   version: 9.0.4
   resolution: "bpmn-moddle@npm:9.0.4"
@@ -7225,6 +7254,18 @@ __metadata:
   dependencies:
     min-dash: "npm:^4.1.1"
   checksum: 10c0/ba82abbf4024eaf960453b8fc22f6a38098dafd8da5770feb55ddcd7ef0cdc8a1e02e524d6efe6f9fa0ca9c15bf70d3b9295ba1e17c55ca2761b111a355644b4
+  languageName: node
+  linkType: hard
+
+"camunda-modeler-robot-plugin@github:datakurre/camunda-modeler-robot-plugin":
+  version: 1.0.0
+  resolution: "camunda-modeler-robot-plugin@https://github.com/datakurre/camunda-modeler-robot-plugin.git#commit=7a70112bb9cd72713823003bb13101f44a7bc67c"
+  dependencies:
+    bpmn-js: "npm:^8.0.0"
+    diagram-js: "npm:^7.0.0"
+    inherits: "npm:^2.0.4"
+    tiny-svg: "npm:^2.2.2"
+  checksum: 10c0/7c19804a6c6e5ba9a8b645aee1a3021c7efd47f3f3dff1f066a869250f26d81756b93feac4605505c7b1229167ef7a082af38aec7a5b607dad6c9f3805094860
   languageName: node
   linkType: hard
 
@@ -7614,6 +7655,13 @@ __metadata:
   version: 3.0.0
   resolution: "common-path-prefix@npm:3.0.0"
   checksum: 10c0/c4a74294e1b1570f4a8ab435285d185a03976c323caa16359053e749db4fde44e3e6586c29cd051100335e11895767cbbd27ea389108e327d62f38daf4548fdb
+  languageName: node
+  linkType: hard
+
+"component-event@npm:^0.1.4":
+  version: 0.1.4
+  resolution: "component-event@npm:0.1.4"
+  checksum: 10c0/0e2dbe53164083b183f906cd4d1c448da67417cc285aaddf1744708f1bb6c1f32014f8a347783af1fe61ccab41109e4e8dd3fd0c689e69ac81d9ed9e26dc9498
   languageName: node
   linkType: hard
 
@@ -8398,6 +8446,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"diagram-js-direct-editing@npm:^1.6.3":
+  version: 1.8.0
+  resolution: "diagram-js-direct-editing@npm:1.8.0"
+  dependencies:
+    min-dash: "npm:^3.5.2"
+    min-dom: "npm:^3.1.3"
+  peerDependencies:
+    diagram-js: "*"
+  checksum: 10c0/b35d1251699f050fa45d7f0824a37e07b5059071cadfc93bb188ee8ef4f040d164f37cc3eb5694c53dafa6f845846b9ecd851a5e20ed72f9f34de5dc34482fbc
+  languageName: node
+  linkType: hard
+
 "diagram-js-direct-editing@npm:^3.2.0":
   version: 3.2.0
   resolution: "diagram-js-direct-editing@npm:3.2.0"
@@ -8459,6 +8519,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"diagram-js@npm:^7.0.0, diagram-js@npm:^7.8.2":
+  version: 7.9.0
+  resolution: "diagram-js@npm:7.9.0"
+  dependencies:
+    css.escape: "npm:^1.5.1"
+    didi: "npm:^5.2.1"
+    hammerjs: "npm:^2.0.1"
+    inherits: "npm:^2.0.4"
+    min-dash: "npm:^3.5.2"
+    min-dom: "npm:^3.1.3"
+    object-refs: "npm:^0.3.0"
+    path-intersection: "npm:^2.2.1"
+    tiny-svg: "npm:^2.2.2"
+  checksum: 10c0/57aa06b0f921b9aa795500bdafca293dffc0d6d99d53a88a72980c488409db349acc528fcc49dd3a7a38bb898d54897f1dc0e5acd5d92ada36a75963eee84a5a
+  languageName: node
+  linkType: hard
+
 "dialog-draggable@npm:^0.1.5":
   version: 0.1.6
   resolution: "dialog-draggable@npm:0.1.6"
@@ -8470,6 +8547,13 @@ __metadata:
   version: 10.2.2
   resolution: "didi@npm:10.2.2"
   checksum: 10c0/31790ac3a40e89d7789516f1db61fa13b2c121272e4d58212065729db4f5e1e3af1fed69022e1316f33fedb63c2e6931fb23255c673a7a61ff3e6c2370b8fa15
+  languageName: node
+  linkType: hard
+
+"didi@npm:^5.2.1":
+  version: 5.2.1
+  resolution: "didi@npm:5.2.1"
+  checksum: 10c0/cc1c7b4894d1fe50c5cc9aeb83645c7cf0ebd2d91c56c7ffa3b2816dd13686141156ba9fc334c61bc8f87e02093472c5d484553262706a0f84c921c00b9832ff
   languageName: node
   linkType: hard
 
@@ -8696,7 +8780,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"domify@npm:^1.4.1":
+"domify@npm:^1.3.1, domify@npm:^1.4.1":
   version: 1.4.2
   resolution: "domify@npm:1.4.2"
   checksum: 10c0/f41c836f979589f3c50f3a1ba414e64f413fad3e5a506ca419533aae0fee9a56f86ec7a4e17d8ceb352bfe23dfc6c9e82cb617b10681f03ac0d1f1693f73387f
@@ -10621,6 +10705,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"hammerjs@npm:^2.0.1":
+  version: 2.0.8
+  resolution: "hammerjs@npm:2.0.8"
+  checksum: 10c0/5c95e5774b5ea49492cb3fa8f1949aea67048a0b84af33acb555e7139abfcf3c83aca2b83e0c5008755bc230166df7b5e469d1e3eb6746c48f215f3672609fed
+  languageName: node
+  linkType: hard
+
 "handle-thing@npm:^2.0.0":
   version: 2.0.1
   resolution: "handle-thing@npm:2.0.1"
@@ -11052,6 +11143,13 @@ __metadata:
   version: 0.1.4
   resolution: "imurmurhash@npm:0.1.4"
   checksum: 10c0/8b51313850dd33605c6c9d3fd9638b714f4c4c40250cff658209f30d40da60f78992fb2df5dabee4acf589a6a82bbc79ad5486550754bd9ec4e3fc0d4a57d6a6
+  languageName: node
+  linkType: hard
+
+"indexof@npm:0.0.1":
+  version: 0.0.1
+  resolution: "indexof@npm:0.0.1"
+  checksum: 10c0/31f2b90def1d5429db21384a10d0ccc0d7bdbf0566d30d7fcabf99c7c2b7ffe420bb8fabadcce85e3d453b0e590c507de64401abe8c3eb238c878e78fcb98d33
   languageName: node
   linkType: hard
 
@@ -12906,6 +13004,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"matches-selector@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "matches-selector@npm:1.2.0"
+  checksum: 10c0/a0bb9457e8fe59a38cb17ca1bf66ac0c31db163b9141254906808f99ce2a734f7e888753b34c4f7631069cf63e34d10eff1a0501a541a0cd233323392f4b71b1
+  languageName: node
+  linkType: hard
+
 "math-intrinsics@npm:^1.1.0":
   version: 1.1.0
   resolution: "math-intrinsics@npm:1.1.0"
@@ -13050,10 +13155,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"min-dash@npm:^3.0.0, min-dash@npm:^3.5.2, min-dash@npm:^3.8.1":
+  version: 3.8.1
+  resolution: "min-dash@npm:3.8.1"
+  checksum: 10c0/30eff7c7936496de022dc64a541aa0ce1db9eadf45425e3d7dc96e0f076677482b66f2888ef191b951558b079a0c0610d48b9e91e667c1ea6a745d730aeb3360
+  languageName: node
+  linkType: hard
+
 "min-dash@npm:^4.0.0, min-dash@npm:^4.1.0, min-dash@npm:^4.1.1, min-dash@npm:^4.2.1, min-dash@npm:^4.2.2, min-dash@npm:^4.2.3":
   version: 4.2.3
   resolution: "min-dash@npm:4.2.3"
   checksum: 10c0/61911a73dba4d082d4987fa56f376d88042e65ea7e234546a10257371d89296e0da0460a44699bbc5748b0cda4582c3be71a7b333e40009437d52fb5eda42f9f
+  languageName: node
+  linkType: hard
+
+"min-dom@npm:^3.1.3":
+  version: 3.2.1
+  resolution: "min-dom@npm:3.2.1"
+  dependencies:
+    component-event: "npm:^0.1.4"
+    domify: "npm:^1.3.1"
+    indexof: "npm:0.0.1"
+    matches-selector: "npm:^1.2.0"
+    min-dash: "npm:^3.8.1"
+  checksum: 10c0/a25ae04c7770ca1b73359ed791df428519374ee43ff3d8062f26b0dd373ed0473820ee5181a66d322b3768fc0ddcfba1126f2b9ebeffbb9141f3471f56d988d8
   languageName: node
   linkType: hard
 
@@ -13295,6 +13420,7 @@ __metadata:
     bpmn-js-token-simulation: "npm:^0.36.2"
     camunda-bpmn-js: "npm:^5.4.2"
     camunda-dmn-moddle: "npm:^1.3.0"
+    camunda-modeler-robot-plugin: "github:datakurre/camunda-modeler-robot-plugin"
     colors: "npm:^1.4.0"
     core-js: "npm:^3.40.0"
     dmn-js: "npm:^17.0.3"
@@ -13385,6 +13511,26 @@ __metadata:
   peerDependencies:
     moddle: ">= 6.2.0"
   checksum: 10c0/f5a9ab4f25602c350ffe3e4efb64ce618f81cb9be1f8fd279b62df76ca355f254f9c156b4e3246b03715660f798c0b56980ad57cf5b2101ca3468c04ba5e9813
+  languageName: node
+  linkType: hard
+
+"moddle-xml@npm:^9.0.6":
+  version: 9.0.6
+  resolution: "moddle-xml@npm:9.0.6"
+  dependencies:
+    min-dash: "npm:^3.5.2"
+    moddle: "npm:^5.0.2"
+    saxen: "npm:^8.1.2"
+  checksum: 10c0/07079400ed0fc4bb1592e23d342c7e127a42db820dfe9b8126fce3fd4da3032dbbe8e9b6b1e5d7f090f106e77b0236aab61e14f06a23392dd85b7f7b5ef262e6
+  languageName: node
+  linkType: hard
+
+"moddle@npm:^5.0.2":
+  version: 5.0.4
+  resolution: "moddle@npm:5.0.4"
+  dependencies:
+    min-dash: "npm:^3.0.0"
+  checksum: 10c0/8628e8240c24971c293a1bd67e7ebb53eb907b899749fea872e8c17963cc64749ee12c534ece458d177a7cad0d24d8bb94c94e13e0843d6b2ea41b669dc18980
   languageName: node
   linkType: hard
 
@@ -13790,6 +13936,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"object-refs@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "object-refs@npm:0.3.0"
+  checksum: 10c0/ee411fb76ea09b1a4106c0c7d30eac30dbe0bea2af0e7280ca022c0c7cd66d8601cd778f797027ba7c0e9762dbe7f2c8fcde74c3c1053248d74b949c95c05023
+  languageName: node
+  linkType: hard
+
 "object-refs@npm:^0.4.0":
   version: 0.4.0
   resolution: "object-refs@npm:0.4.0"
@@ -14169,6 +14322,13 @@ __metadata:
   version: 5.0.0
   resolution: "path-exists@npm:5.0.0"
   checksum: 10c0/b170f3060b31604cde93eefdb7392b89d832dfbc1bed717c9718cbe0f230c1669b7e75f87e19901da2250b84d092989a0f9e44d2ef41deb09aa3ad28e691a40a
+  languageName: node
+  linkType: hard
+
+"path-intersection@npm:^2.2.1":
+  version: 2.2.1
+  resolution: "path-intersection@npm:2.2.1"
+  checksum: 10c0/103b705e231d939ee84f494bf6a5a8026d604ec9781b1994c6f335e089b9e2c2346b8866cccc1c52abc1588aa49afa92f805b4d9f9335a40458bb97673bcd531
   languageName: node
   linkType: hard
 
@@ -15854,6 +16014,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"saxen@npm:^8.1.2":
+  version: 8.1.2
+  resolution: "saxen@npm:8.1.2"
+  checksum: 10c0/dc5f1305bcc79a6b92fb5c9f0ae635efc667bc4cb69fbcb6c04ffd8efb40a8e036c71274e1830146ed09a686708fea30c74fd184cf9b1b90b7d5a85b8e1540f5
+  languageName: node
+  linkType: hard
+
 "saxes@npm:^6.0.0":
   version: 6.0.0
   resolution: "saxes@npm:6.0.0"
@@ -16993,6 +17160,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"tiny-svg@npm:^2.2.2":
+  version: 2.2.4
+  resolution: "tiny-svg@npm:2.2.4"
+  checksum: 10c0/cfb5fb1fec11bd595ad9a20abc09e4d74af159009a05b0c62c6864e131ad43adac9a150de66bc49ae201a7ead0eda4d7e22cde3f620fa9f87087c4a312906842
+  languageName: node
+  linkType: hard
+
 "tiny-svg@npm:^3.0.0, tiny-svg@npm:^3.0.1, tiny-svg@npm:^3.1.2, tiny-svg@npm:^3.1.3":
   version: 3.1.3
   resolution: "tiny-svg@npm:3.1.3"
@@ -17508,21 +17682,21 @@ __metadata:
 
 "typescript@patch:typescript@npm%3A^5.7.3#optional!builtin<compat/typescript>":
   version: 5.9.2
-  resolution: "typescript@patch:typescript@npm%3A5.9.2#optional!builtin<compat/typescript>::version=5.9.2&hash=5786d5"
+  resolution: "typescript@patch:typescript@npm%3A5.9.2#optional!builtin<compat/typescript>::version=5.9.2&hash=8c6c40"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10c0/34d2a8e23eb8e0d1875072064d5e1d9c102e0bdce56a10a25c0b917b8aa9001a9cf5c225df12497e99da107dc379360bc138163c66b55b95f5b105b50578067e
+  checksum: 10c0/66fc07779427a7c3fa97da0cf2e62595eaff2cea4594d45497d294bfa7cb514d164f0b6ce7a5121652cf44c0822af74e29ee579c771c405e002d1f23cf06bfde
   languageName: node
   linkType: hard
 
 "typescript@patch:typescript@npm%3A~5.7.2#optional!builtin<compat/typescript>":
   version: 5.7.3
-  resolution: "typescript@patch:typescript@npm%3A5.7.3#optional!builtin<compat/typescript>::version=5.7.3&hash=5786d5"
+  resolution: "typescript@patch:typescript@npm%3A5.7.3#optional!builtin<compat/typescript>::version=5.7.3&hash=8c6c40"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10c0/6fd7e0ed3bf23a81246878c613423730c40e8bdbfec4c6e4d7bf1b847cbb39076e56ad5f50aa9d7ebd89877999abaee216002d3f2818885e41c907caaa192cc4
+  checksum: 10c0/3b56d6afa03d9f6172d0b9cdb10e6b1efc9abc1608efd7a3d2f38773d5d8cfb9bbc68dfb72f0a7de5e8db04fc847f4e4baeddcd5ad9c9feda072234f0d788896
   languageName: node
   linkType: hard
 

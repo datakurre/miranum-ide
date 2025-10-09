@@ -4,6 +4,8 @@ import BpmnModeler8 from "camunda-bpmn-js/lib/camunda-cloud/Modeler";
 import { ImportXMLError, ImportXMLResult, SaveXMLResult } from "bpmn-js/lib/BaseViewer";
 import TokenSimulationModule from "bpmn-js-token-simulation";
 import ElementTemplateChooserModule from "@bpmn-io/element-template-chooser";
+/* @ts-ignore */
+import RobotModule from "camunda-modeler-robot-plugin/dist/module";
 import { CreateAppendElementTemplatesModule } from "bpmn-js-create-append-anything";
 import { ExtendElementTemplates } from "@miranum-ide/miranum-create-append-c7-element-templates";
 import {
@@ -55,6 +57,7 @@ export function createModeler(engine: "c7" | "c8"): Modeler {
                 ...modelerOptions,
                 additionalModules: [
                     ...commonModules,
+                    RobotModule,
                     ExtendElementTemplates,
                     CreateAppendElementTemplatesModule,
                     miragonProviderModule,
