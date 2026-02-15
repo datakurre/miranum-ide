@@ -10,7 +10,14 @@
         <link rel="stylesheet" href="/src/styles.css" />
     </head>
     <body>
-        <miranum-ide-root></miranum-ide-root>
+        <div id="app" style="height: 100vh">
+            <div id="js-drop-zone" class="content with-diagram">
+                <div id="js-split">
+                    <div id="js-canvas" class="canvas"></div>
+                    <div id="js-properties-panel" class="properties-panel-parent"></div>
+                </div>
+            </div>
+        </div>
         <script type="module" src="/src/main.ts"></script>
     </body>
 </html>

@@ -1,3 +1,5 @@
+// split
+import Split from 'split.js'
 // dmn-js
 import { DiagramWarning } from "dmn-js/lib/Modeler";
 // css
@@ -57,8 +59,21 @@ window.onload = async function () {
 
     vscode.postMessage(new GetDmnFileCommand());
     const dmnFile = await dmnFileResolver.wait();
+    setupSplit();
     await initializeModeler(dmnFile?.content);
 };
+
+function setupSplit() {
+    Split(['#js-canvas', '#js-properties-panel'], {
+        sizes: [70, 30],
+        minSize: 200,
+        gutterSize: 4,
+        cursor: 'col-resize',
+        direction: 'horizontal',
+        snapOffset: 0,
+        dragInterval: 1,
+    });
+}
 
 async function initializeModeler(dmnFile: string | undefined) {
     try {
